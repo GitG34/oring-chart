@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://GitG34.github.io/oring-chart/sitemap.xml
